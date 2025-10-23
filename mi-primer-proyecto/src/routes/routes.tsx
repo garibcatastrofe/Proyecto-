@@ -14,7 +14,7 @@ const Layout: React.FC = () => {
   return (
     <section className="flex">
       <NavBar>
-        <NavItem to="/home" text="Inicio" />
+        <NavItem to="/" text="Inicio" />
         <NavItem to="/about" text="About" />
         <NavItem to="/information" text="Information" />
       </NavBar>
@@ -22,7 +22,7 @@ const Layout: React.FC = () => {
       {/* RUTAS */}
       <Routes>
         {/* GENERALES */}
-        <Route path="/home" element={<Home />} />
+        <Route index element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/information" element={<Information />} />
 
